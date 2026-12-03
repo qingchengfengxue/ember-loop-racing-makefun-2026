@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; width: 1200px; height: 760px; overflow: hidden; background: #07131e; }
+body { font-family: "Segoe UI", Inter, system-ui, sans-serif; color: #eef7ff; }
+#app { position: relative; width: 1200px; height: 760px; }
+#game { display: block; width: 1200px; height: 760px; }
+#overlay { position: absolute; inset: 0; pointer-events: none; }
+.sheet {
+  pointer-events: auto;
+  position: absolute;
+  background: linear-gradient(160deg, rgba(12,35,53,.96), rgba(7,19,30,.94));
+  border: 1px solid rgba(75,224,210,.45);
+  border-radius: 24px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.45);
+  padding: 30px 34px;
+}
+.intro { left: 54px; top: 112px; width: 560px; }
+.finish { left: 390px; top: 170px; width: 420px; text-align: center; }
+.eyebrow { color: #4be0d2; font-size: 13px; font-weight: 800; letter-spacing: .22em; }
+.sheet h1 { margin: 8px 0 12px; font-size: 48px; line-height: 1; letter-spacing: -.04em; }
+.sheet p { color: #a9c2d5; font-size: 16px; line-height: 1.5; margin: 0 0 18px; }
+.rules { display: grid; gap: 10px; margin-bottom: 18px; }
+.rules div { border-left: 3px solid #ffd166; padding: 4px 0 4px 12px; }
+.rules b { display: block; color: #eef7ff; font-size: 15px; }
+.rules span { color: #91a9bd; font-size: 13px; }
+.controls { color: #91a9bd; font-size: 13px; line-height: 1.5; margin-bottom: 16px; }
+button {
+  pointer-events: auto;
+  border: 0;
+  border-radius: 14px;
+  padding: 13px 22px;
+  background: #4be0d2;
+  color: #06202a;
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.08); }
+.result { font-size: 92px; font-weight: 900; color: #ffd166; line-height: 1; }
+.result small { font-size: 24px; margin-left: 6px; }
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
